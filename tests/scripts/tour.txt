@@ -1,0 +1,70 @@
+# TODDLER JAMS on the host: the friends, BIG and LITTLE, the surprises, the three games, the grown-ups' pages
+1200 shot
+3000 keys 0x1
+3150 keys 0
+3350 shot
+4200 keys 0x2
+4300 keys 0
+4500 shot
+5400 keys 0x4
+5500 keys 0
+5700 shot
+6600 keys 0x200
+6700 keys 0
+6900 shot
+7800 keys 0x8000
+7900 keys 0
+8100 shot
+9000 btn 0
+9300 shot
+10500 btn 1
+10600 btn 1
+10900 shot
+12000 btn 12
+12600 btn 2
+13000 shot
+13500 btn 4
+14700 shot
+15200 btn 10
+15600 shot
+16300 shot
+17500 btn 9
+18800 shot
+19500 btn 13
+20800 shot
+21500 btn 9
+22500 btn 3
+23000 keys 0x80
+23100 keys 0
+23300 keys 0x4000
+23400 keys 0
+23500 keys 0x100000
+23600 keys 0
+23800 shot
+24500 btn 11
+27000 shot
+29000 btn 3
+29400 keys 0x1
+29500 keys 0
+29800 shot
+30400 keys 0x2
+30500 keys 0
+30700 shot
+31400 keys 0x4000
+31500 keys 0
+31800 shot
+32500 btn 11
+40000 shot
+42500 btn 8
+43000 btn 3
+43500 btndown 7
+45700 shot
+45900 btnup 7
+46500 btndown 6
+48700 shot
+48900 btnup 6
+49500 keys 0x1000
+49600 keys 0
+50000 btn 11
+54000 shot
+57000 end
