@@ -1,0 +1,14 @@
+{
+  "what": "A music toy for very small hands. Sixteen animal friends who pop up and say their sounds, a rainbow xylophone with smiling shapes, a silly blob with boings and honks; a band to jam with, sing-alongs, bubbles and peekaboo. No menus, nothing flashes, and a volume ceiling for grown-ups.",
+  "displayname": "TODDLER JAMS",
+  "author": "PonkFM",
+  "kinds": [
+    "other"
+  ],
+  "devices": [
+    "m-vave-fm-1"
+  ],
+  "image": "docs/card.png",
+  "sounds": "none",
+  "color": "#FF7EB6"
+}
